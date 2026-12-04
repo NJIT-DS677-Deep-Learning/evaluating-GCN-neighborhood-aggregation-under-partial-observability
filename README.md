@@ -3,8 +3,8 @@
 ## Course
 * **Deep Learning:** [DS677]
 * **Instructors:**
-* Prof. Ioannis Koutis
-* Prof. Akshay Rangamani
+* Professor Ioannis Koutis
+* Professor Akshay Rangamani
 
 ---
 
