@@ -1,0 +1,8 @@
+job 1739618_0 on n0802: model=mlp seed=0 frames=10000000 radius=1.0
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-49bba299-ebcd-edba-b551-7417df0bb696)
+  MIG 2g.10gb     Device  0: (UUID: MIG-53431be1-c000-519f-9f17-dac63616244d)
+GPU 1: NVIDIA A100-PCIE-40GB (UUID: GPU-c7beb11a-215d-9d5b-eff0-f2f6fe47c8ff)
+model=mlp seed=0 radius=1.0 actor_params=71684 device=cuda
+[92m2026-12-02 15:57:43,110 [torchrl][INFO][0m    Initialized LazyTensorStorage with torch.Size([60000]) shape[92m [END][0m
+{"drop_prob": 0.0, "comm_models_set": 0, "episodes": 1000, "return_mean": 1.0190300941467285, "return_se": 0.009478859603404999, "success_rate": 0.9990000128746033, "success_se": 0.0009999999310821295, "episode_steps_mean": 40.4010009765625, "collision_steps_per_agent": 0.0273333340883255, "frac_pairs_in_radius": 0.5999082326889038, "return_delta_vs_p0": 0.0, "return_delta_se": 0.0, "collision_steps_delta_vs_p0": 0.0, "collision_steps_delta_se": 0.0, "episode_steps_delta_vs_p0": 0.0, "episode_steps_delta_se": 0.0}
+saved /mmfs1/course/2026/fall/ds/677/ikoutis/ws333/marl/results/mlp_r1.0_s0/results.json in 2570 s
