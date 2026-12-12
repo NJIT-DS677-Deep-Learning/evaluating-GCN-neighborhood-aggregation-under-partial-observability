@@ -1,0 +1,5 @@
+/course/2026/fall/ds/677/ikoutis/ws333/env/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/course/2026/fall/ds/677/ikoutis/ws333/env/lib/python3.11/site-packages/torchrl/collectors/_base.py:1045: DeprecationWarning: SyncDataCollector has been deprecated and will be removed in v0.13. Please use Collector instead.
+  warnings.warn(
+  0%|          | 0/2 [00:00<?, ?it/s]mean return = -0.5807279348373413:  50%|█████     | 1/2 [00:12<00:12, 12.43s/it]mean return = -0.32485002279281616: 100%|██████████| 2/2 [00:24<00:00, 12.17s/it]mean return = -0.32485002279281616: 100%|██████████| 2/2 [00:24<00:00, 12.21s/it]
